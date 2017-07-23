@@ -4,7 +4,7 @@
 ### Introduction
 Traditional Chinese Medicine (TCM), an traditional medicine originates from ancient China with a history of more than 5000 years, is widely used in Taiwan. A majority (> 60%) of Taiwanese used TCM for their illness in conjunction with the so-called western medicine. In Taiwan, 40 millions of TCM had been made by Taiwan's residents and 2 billions Chinese herb had been prescribed in a year. These prescriptions were encrypted and released by Taiwan's government as the largest Chinese herb prescription database in the world.
 
-[Chinese Herb Map (CHM)]() had been used to present the relationship among Chinese herbs that prescribed by the Chinese medicine physician. Our team had published lots of articles used CHM previously. 
+[Chinese Herb Map (CHM)](Chinses-Herb-Map) had been used to present the relationship among Chinese herbs that prescribed by the Chinese medicine physician. Our team had published lots of articles used CHM previously. 
 
 The aim of this project is to provide an analysis and knowledge sharing platform for such a large database. Chinese medicine physicians, 
 
