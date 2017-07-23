@@ -26,4 +26,22 @@ The whole installation process has two parts: 1) **Computing Node computer cente
 	* just leave the working directory empty
     
 ### Part 2. Local installation ###
-1. Standard configuration as Computer center (台灣國網中心)
+1. Standard installation of [KNIME](https://www.knime.org/)
+2. Standard installation of Python 2.7 (3.x does not work)
+3. Install Python library
+
+        pip install pandas
+        pip install numpyimport xml.etree.ElementTree as ET
+        pip install networkx
+        pip install grequests
+        pip install json
+        pip install urllib
+        pip install unicodecsv
+        pip install snap
+        pip install requests
+        pip install numpy
+        pip install py2cytoscape
+        pip install urllib
+
+4. Download and install [klink.exe](http://www.9bis.net/kitty/?page=Download)
+
