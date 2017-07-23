@@ -43,5 +43,6 @@ The whole installation process has two parts: 1) **Computing Node computer cente
         pip install py2cytoscape
         pip install urllib
 
-4. Download and install [klink.exe](http://www.9bis.net/kitty/?page=Download)
+4. Download, install and append [klink.exe](http://www.9bis.net/kitty/?page=Download) in the PATH variable
+5. Download all files in \src\LocalSetup 
 
