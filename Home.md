@@ -8,6 +8,4 @@ Traditional Chinese Medicine (TCM), an traditional medicine originates from anci
 
 The aim of this project is to provide an analysis and knowledge sharing platform for such a large database. CHM will be mined from the large database automatically and boosted in terms of research time.
 
-`[Chinese version 中文版本]`
-
 
