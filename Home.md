@@ -1,5 +1,5 @@
 # Chinese Herb Map miner (CHMminer)
-## Analysis, Visualization and knowledge Sharing platform for big data in Chinese Medicine
+An analysis, visualization and knowledge sharing platform for big data in Chinese Medicine
 
 ### Introduction
 Traditional Chinese Medicine (TCM), an traditional medicine originates from ancient China with a history of more than 5000 years, is widely used in Taiwan. A majority (> 60%) of Taiwanese used TCM for their illness in conjunction with the so-called western medicine. In Taiwan, 40 millions of TCM had been made by Taiwan's residents and 2 billions Chinese herb had been prescribed in a year. These prescriptions were encrypted and released by Taiwan's government as the largest Chinese herb prescription database in the world.
